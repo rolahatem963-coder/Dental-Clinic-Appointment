@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <title>Confirm Appointment - Smile Dental Clinic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smile Dental Clinic</h1>
+    </header>
+
+    <section class="container">
+        <div class="confirm-box">
+            <h2>Review Your Appointment Details</h2>
+            <p>Check your entered information carefully before confirming or canceling:</p>
+            <div id="bookingSummary" class="details">
+                <p><strong>Patient Name:</strong> <span id="showName">---</span></p>
+                <p><strong>Phone Number:</strong> <span id="showPhone">---</span></p>
+                <p><strong>Doctor:</strong> <span id="showDoctor">---</span></p>
+                <p><strong>Date:</strong> <span id="showDate">---</span></p>
+                <p><strong>Time:</strong> <span id="showTime">---</span></p>
+            </div>
+            <p id="statusMessage"></p>
+            <div class="buttons-group">
+                <button type="button" id="confirmBtn" class="btn">Confirm Booking</button>
+                <button type="button" id="cancelBtn" class="btn btn-cancel">Cancel Booking</button>
+            </div>
+            <br>
+            <a href="index.html">Back to Home</a>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
